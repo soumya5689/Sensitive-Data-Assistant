@@ -1,0 +1,79 @@
+/* Main background */
+.stApp {
+    background-color: #f5f7fb;
+}
+
+/* Hide Streamlit menu */
+#MainMenu,
+footer,
+header {
+    visibility: hidden;
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(135deg,#1e3a8a,#2563eb);
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    margin:0;
+    font-size:34px;
+}
+
+.hero p{
+    margin-top:8px;
+    font-size:18px;
+}
+
+/* Metric cards */
+.metric-card{
+    background:white;
+    border-radius:14px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    border-left:6px solid #2563eb;
+    margin-bottom:15px;
+}
+
+.metric-title{
+    color:#555;
+    font-size:16px;
+}
+
+.metric-value{
+    font-size:34px;
+    font-weight:bold;
+    color:#111827;
+}
+
+/* Risk Card */
+
+.risk-high{
+    background:#ffe5e5;
+    border-left:8px solid #ef4444;
+}
+
+.risk-medium{
+    background:#fff7db;
+    border-left:8px solid #f59e0b;
+}
+
+.risk-low{
+    background:#e7f8ec;
+    border-left:8px solid #10b981;
+}
+
+/* Section Title */
+
+.section-title{
+    font-size:24px;
+    font-weight:bold;
+    color:#1f2937;
+    margin-top:15px;
+    margin-bottom:15px;
+}
